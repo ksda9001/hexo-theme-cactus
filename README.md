@@ -1,5 +1,7 @@
 # Cactus — Hexo theme
 
+[简体中文](README.zh-CN.md) · **English**
+
 A responsive, clean and simple [Hexo](https://hexo.io) theme for a personal website or blog. This repository mirrors/customizes the upstream [Cactus theme by Pieter Robberechts](https://github.com/probberechts/hexo-theme-cactus); its demonstration and detailed configuration guide below refer to that upstream project.
 
 :cactus: [Demo](https://probberechts.github.io/hexo-theme-cactus/)
@@ -17,6 +19,26 @@ A responsive, clean and simple [Hexo](https://hexo.io) theme for a personal webs
 | Theme development | [`package.json`](package.json) (`npm run lint`, `npm test`), [`gulpfile.js`](gulpfile.js) |
 
 This is a theme, not a standalone Hexo website. The installation commands below are run from an existing Hexo site's root. The listed compatibility comes from the original theme documentation; this snapshot has not been retested against every Hexo/Node release.
+
+## Quick start: a blank blog to first article
+
+With a Node/npm environment compatible with your Hexo version, start in a new local folder:
+
+```sh
+npx hexo-cli init my-blog
+cd my-blog
+npm install
+git clone https://github.com/ksda9001/hexo-theme-cactus.git themes/cactus
+```
+
+Set `theme: cactus` in the site's primary `_config.yml`, then run:
+
+```sh
+npx hexo new post "My first Cactus post"
+npx hexo server
+```
+
+Edit the resulting file under `source/_posts/`. Open the local URL printed by Hexo (usually `http://localhost:4000`); the expected result is a responsive Cactus blog containing the article. If the default Landscape theme still appears, confirm the theme setting and the `themes/cactus` checkout. If content or styling seems stale, clear generated cache with `npx hexo clean`, then generate again with `npx hexo generate`. The `public/` folder contains the static output; no hosting is needed for the local preview.
 
 ## Summary
 
