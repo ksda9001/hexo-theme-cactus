@@ -1,10 +1,22 @@
-# Cactus
+# Cactus — Hexo theme
 
-A responsive, clean and simple [Hexo](http://hexo.io) theme for a personal website.
+A responsive, clean and simple [Hexo](https://hexo.io) theme for a personal website or blog. This repository mirrors/customizes the upstream [Cactus theme by Pieter Robberechts](https://github.com/probberechts/hexo-theme-cactus); its demonstration and detailed configuration guide below refer to that upstream project.
 
 :cactus: [Demo](https://probberechts.github.io/hexo-theme-cactus/)
 
 ![screenshot](https://user-images.githubusercontent.com/2175271/137625287-24a4ac77-fbc9-4c99-a4cd-90455d93d13c.png)
+
+## At a glance
+
+| Area | Where to look |
+| --- | --- |
+| Theme settings | [`_config.yml`](_config.yml) |
+| Page and article templates | [`layout/`](layout/) |
+| Styles and client scripts | [`source/`](source/) |
+| Language strings | [`languages/`](languages/) |
+| Theme development | [`package.json`](package.json) (`npm run lint`, `npm test`), [`gulpfile.js`](gulpfile.js) |
+
+This is a theme, not a standalone Hexo website. The installation commands below are run from an existing Hexo site's root. The listed compatibility comes from the original theme documentation; this snapshot has not been retested against every Hexo/Node release.
 
 ## Summary
 
@@ -55,8 +67,10 @@ A responsive, clean and simple [Hexo](http://hexo.io) theme for a personal websi
 1. In the `root` directory:
 
     ```sh
-    $ git clone https://github.com/probberechts/hexo-theme-cactus.git themes/cactus
+    $ git clone https://github.com/ksda9001/hexo-theme-cactus.git themes/cactus
     ```
+
+   To install the original upstream version instead, use `https://github.com/probberechts/hexo-theme-cactus.git`.
 
 2. Change the `theme` property in the `_config.yml` file.
 
@@ -270,19 +284,19 @@ Add you Google, Baidu, Cloudflare or Umami Analytics `tracking_id` to the `_conf
 ```yml
 google_analytics:
   enabled: true
-  id: 'UA-49627206-1'
+  id: 'YOUR_GOOGLE_ANALYTICS_ID'
 
 baidu_analytics:
   enabled: true
-  id: 2e6da3c375c8a87f5b664cea6d4cb29c
+  id: YOUR_BAIDU_ANALYTICS_ID
 
 cloudflare_analytics:
   enabled: true
-  id: 0dabb6e21848405483a237e6a7b6ed04
+  id: YOUR_CLOUDFLARE_ANALYTICS_ID
 
 umami_analytics:
   enabled: false
-  id: e77e68be-f6e4-4br3-9365-2b76b57cd571
+  id: YOUR_UMAMI_WEBSITE_ID
   host: https://analytics.domain.com
   script_name: umami.js
 ```
@@ -433,4 +447,4 @@ nav:
 
 ## License
 
-MIT
+[MIT](LICENSE). See the license file for the original author and color-scheme contributor copyright notices.
